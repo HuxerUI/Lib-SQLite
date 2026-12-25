@@ -8,14 +8,15 @@ license     = "MIT"
 repo        = "https://github.com/HuxerUI/Lib-SQLite"
 
 [package.metadata.huxerui]
-library   = "HuxerUI::SQLite"
-resources = "resources"
-name      = "sqlite"
-id        = "org.huxerui.sqlite"
-namespace = "huxerui::sqlite"
+library            = "HuxerUI::SQLite"
+resources          = "resources"
+resource_namespace = "sqlite"
+name               = "sqlite"
+id                 = "org.huxerui.sqlite"
+namespace          = "huxerui::sqlite"
 
 [dependencies]
-huxerui.huxerui = "0.9.0"
+huxerui.huxerui = "0.9.5"
 
 [targets.huxerui_sqlite]
 kind = "lib"
